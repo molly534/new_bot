@@ -1,0 +1,102 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чат-бот Ботти</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="chat-container">
+
+        <header class="chat-header">
+            <div>
+                <h1>Чат-бот Ботти</h1>
+                <p>Твой виртуальный собеседник</p>
+            </div>
+            <button id="clear-chat" class="clear-btn" type="button">
+                Очистить историю
+            </button>
+        </header>
+
+        <!-- Авторизация -->
+        <section id="auth-section">
+            <h2>Вход в аккаунт</h2>
+
+            <form id="login-form">
+                <input type="text" id="login-username"
+                       placeholder="Логин" required>
+
+                <input type="password" id="login-password"
+                       placeholder="Пароль" required>
+
+                <button type="submit">Войти</button>
+            </form>
+
+            <hr>
+
+            <h2>Регистрация</h2>
+
+            <form id="register-form">
+                <input type="text" id="register-username"
+                       placeholder="Придумайте логин" required>
+
+                <input type="email" id="register-email"
+                       placeholder="Ваш email" required>
+
+                <input type="password" id="register-password"
+                       placeholder="Придумайте пароль (от 6 символов)"
+                       minlength="6" required>
+
+                <button type="submit">Зарегистрироваться</button>
+            </form>
+
+            <p id="auth-message"></p>
+        </section>
+
+        <!-- Чат -->
+        <section id="chat-section" hidden>
+
+            <section id="chat-messages" class="chat-messages"
+                     aria-live="polite"
+                     aria-label="История переписки">
+
+                <div class="message bot-message">
+                    <div class="message-text">
+                        Привет! Напиши мне что-нибудь, например,
+                        «Как дела?» или «Расскажи шутку».
+                    </div>
+                </div>
+
+            </section>
+
+            <div class="typing-indicator" id="typing-indicator"
+                 aria-live="polite">
+                <span class="typing-dots">•••</span>
+                Ботти печатает...
+            </div>
+
+            <form class="input-container" id="chat-form">
+                <input type="text" id="user-input"
+                       placeholder="Введите сообщение..."
+                       autocomplete="off"
+                       aria-label="Ваше сообщение">
+
+                <button id="send-button" type="submit">
+                    Отправить
+                </button>
+            </form>
+
+            <p class="hint">
+                Нажмите Enter или кнопку «Отправить»
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
+```

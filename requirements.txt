@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+pwdlib[argon2]
+PyJWT
+python-multipart
+email-validator
+pytest
+httpx
